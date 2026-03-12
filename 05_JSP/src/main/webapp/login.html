@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+}
+
+/* 로그인 박스 */
+form {
+    background: white;
+    padding: 40px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* 각 줄 */
+form div {
+    margin-bottom: 15px;
+}
+
+/* input */
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* 버튼 */
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #4CAF50;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+
+</style>
+
+<body>
+		<form action="login_output2.jsp" method="post">
+		<div>
+		
+		<div>ID : <input type = "text" name = "id"> </div>
+		<div>PW : <input type = "password" name ="pw"> </div>
+		<div> <button type = "submit"> login </button> </div>
+		</div>
+		
+		
+		
+		</form>
+</body>
+</html>

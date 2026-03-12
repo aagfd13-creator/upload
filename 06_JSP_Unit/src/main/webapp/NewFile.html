@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#f3f4f6;
+    font-family: Arial, sans-serif;
+}
+
+/* 폼 박스 */
+form{
+    background:white;
+    padding:40px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+/* 제목 */
+form div{
+    font-size:16px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+/* input */
+input{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+/* select */
+select{
+    width:100%;
+    padding:10px;
+    margin-top:8px;
+    margin-bottom:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    font-size:14px;
+}
+
+/* 버튼 */
+button{
+    width:100%;
+    padding:10px;
+    background:#4CAF50;
+    color:white;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+/* hover 효과 */
+button:hover{
+    background:#43a047;
+}
+</style>
+
+<form action="NewFile2.jsp">
+<div>변환할 값</div><br>
+<input name = "num">
+
+
+
+<div>단위</div><br>
+<select name = "trans">
+<option value = "a">cm -> inch</option>
+<option value = "b">㎡ -> 평</option>
+<option value = "c">℃ -> ℉</option>
+<option value = "d">km/h -> mi/h</option>
+</select>
+<button>확인</button>
+</form>
+
+</body>
+</html>
