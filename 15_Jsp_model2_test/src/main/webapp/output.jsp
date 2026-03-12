@@ -14,6 +14,7 @@
 
     이름 : <%=bb.getName()%><br>
     나이 : <%=bb.getAge()%><br>
+
     성별 : <%=bb.getGd()%><br>
     취미 : <%=bb.getHb()%><br>
 </head>
